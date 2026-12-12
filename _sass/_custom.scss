@@ -1,4 +1,98 @@
-/* 
+// UVa Brand Palette
+$uva-navy: #232D4B;
+$uva-navy-dark: #192036;
+$uva-orange: #E57200;
+$uva-orange-hover: #C86300;
+$uva-parchment: #F8F7F4;
+
+// 1. Typography: Avenir Next weights & tracking
+body {
+  font-weight: 400;
+  color: #1F242D;
+  background-color: $uva-parchment;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: $uva-navy;
+}
+
+// Hero banner title & subtitle on landing page
+#home-title-box h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+
+#home-title-box p {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+// Uppercase section & card headers for crisp archival labels
+.card-header, .h5.card-title {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+// 2. Navigation Bar (UVa Navy with Orange active indicator)
+.navbar {
+  background-color: $uva-navy !important;
+  border-bottom: 3px solid $uva-orange;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: #FFFFFF !important;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: $uva-orange !important;
+}
+
+// 3. Primary & Outline Buttons
+.btn-primary {
+  background-color: $uva-navy;
+  border-color: $uva-navy;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: $uva-orange;
+  border-color: $uva-orange;
+  color: #FFFFFF;
+}
+
+.btn-outline-secondary {
+  color: $uva-navy;
+  border-color: $uva-navy;
+  font-weight: 500;
+}
+
+.btn-outline-secondary:hover {
+  background-color: $uva-navy;
+  border-color: $uva-navy;
+  color: #FFFFFF;
+}
+
+// 4. Links, Badges & Cards
+a {
+  color: $uva-navy;
+}
+
+a:hover {
+  color: $uva-orange;
+}
+
+.card {
+  border-color: rgba(35, 45, 75, 0.14);
+}/* 
     Put your custom SCSS here! 
     This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
