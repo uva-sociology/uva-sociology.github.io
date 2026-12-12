@@ -1,5 +1,6 @@
 field,display_name,btn,hidden,sort_name
-date,Date,,,Date
-creator,Creator,,,
-subject,,true
-location,,true
+date,Year Hired,true,,Year Hired
+status,Rank / Status,,,
+location,PhD Institution,true,,PhD Institution
+phd_year,PhD Year,,,PhD Year
+faculty_featured,Faculty Featured,true,true,
