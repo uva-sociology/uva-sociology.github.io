@@ -1,6 +1,6 @@
 objectid,date,title,display_template,object_location,faculty_featured,status,location,phd_year,latitude,longitude
-corks_curls_gee_1926,1926,Wilson Gee Short Bio,pdf,Gee_Corks_Curls1926.pdf,Wilson Gee,,,,,
-corks_curls_art_1926,1926,Academic Poster,pdf,Corks_Curls_1926_Art.pdf,,,,,,
+corks_curls_gee_1926,1926,Wilson Gee Short Bio,pdf,objects/Gee_Corks_Curls1926.pdf,Wilson Gee,,,,,
+corks_curls_art_1926,1926,Academic Poster,pdf,objects/Corks_Curls_1926_Art.pdf,,,,,,
 william-royal-smithey,1918,William Royal Smithey,record,,,Education / Educational Sociology,,,,
 wilson-gee,1923,Wilson Gee,record,,Wilson Gee,Professor of Rural Economics and Rural Sociology,University of California,,37.8719,-122.2585
 floyd-nelson-house,1926,Floyd Nelson House,record,,,Professor of Sociology; Professor Emeritus,University of Chicago,1924,41.7886,-87.5987
