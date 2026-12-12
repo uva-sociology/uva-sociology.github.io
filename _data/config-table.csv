@@ -1,5 +1,7 @@
 field,display_name
-title,Title
-date,Date
-description,Description
-subject,Subjects
+title,Name
+date,Year Hired
+status,Rank / Status
+location,PhD Institution
+phd_year,PhD Year
+faculty_featured,Faculty Featured
