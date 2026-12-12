@@ -1,8 +1,8 @@
 field,display_name,browse_link,external_link
-title,Name,
-date,Year Hired,
-status,Rank / Status,
-location,PhD Institution,true
-phd_year,PhD Year,
-faculty_featured,Faculty Featured,true
-format,Format,
+title,Name,,
+date,Year Hired,,
+status,Rank / Status,,
+location,PhD Institution,true,
+phd_year,PhD Year,,
+faculty_featured,Faculty Featured,true,
+format,Format,,
