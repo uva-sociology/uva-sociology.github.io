@@ -92,13 +92,17 @@ a:hover {
 
 .card {
   border-color: rgba(35, 45, 75, 0.14);
-}/* 
-    Put your custom SCSS here! 
-/* Show full uncropped banner image centered on UVa Navy */
+}
+
+.card {
+  border-color: rgba(35, 45, 75, 0.14);
+}
+
+// 5. Homepage Hero Banner Framing
 #home-banner {
   background-size: contain !important;
   background-repeat: no-repeat !important;
-  background-color: #232D4B;
-  min-height: 300px !important;
-}    This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
-*/
+  background-color: $uva-navy;
+  background-position: center center !important;
+  min-height: 260px !important;
+}
