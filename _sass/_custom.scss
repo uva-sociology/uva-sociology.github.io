@@ -98,11 +98,38 @@ a:hover {
   border-color: rgba(35, 45, 75, 0.14);
 }
 
-// 5. Homepage Hero Banner Framing
+// 5. Split Editorial Homepage Hero Banner
 #home-banner {
-  background-size: contain !important;
+  background-color: $uva-navy !important;
+  background-size: 46% auto !important;
   background-repeat: no-repeat !important;
-  background-color: $uva-navy;
-  background-position: center center !important;
-  min-height: 260px !important;
+  background-position: right 4% center !important;
+  min-height: 360px !important;
+  display: flex;
+  align-items: center;
+}
+
+#home-title-box {
+  width: 50%;
+  margin-left: 3% !important;
+  margin-right: auto !important;
+  text-align: left !important;
+  background-color: transparent !important;
+  border-left: 4px solid $uva-orange;
+  padding: 1rem 1.5rem !important;
+}
+
+// Stack cleanly on mobile screens
+@media (max-width: 768px) {
+  #home-banner {
+    background-size: cover !important;
+    background-position: center 30% !important;
+    min-height: 280px !important;
+  }
+
+  #home-title-box {
+    width: 92%;
+    margin: 0 auto !important;
+    background-color: rgba(35, 45, 75, 0.86) !important;
+  }
 }
