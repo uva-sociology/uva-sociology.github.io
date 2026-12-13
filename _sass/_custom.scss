@@ -94,5 +94,11 @@ a:hover {
   border-color: rgba(35, 45, 75, 0.14);
 }/* 
     Put your custom SCSS here! 
-    This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
+/* Show full uncropped banner image centered on UVa Navy */
+#home-banner {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-color: #232D4B;
+  min-height: 300px !important;
+}    This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
