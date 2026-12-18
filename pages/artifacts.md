@@ -4,12 +4,11 @@ layout: page
 permalink: /artifacts.html
 ---
 
-## Artifacts
+<h2>Artifacts</h2>
+<p>Explore historical documents, photographs, and departmental memorabilia from 100 years of Sociology at UVa.</p>
 
-Explore historical documents, photographs, and departmental memorabilia from 100 years of Sociology at UVa.
-
-{%- assign all_items = site.data[site.metadata] | where_exp: 'item', 'item.objectid' -%}
-{%- assign artifacts = all_items | where_exp: 'item', 'item.artifact == "yes"' | sort: 'date' -%}
+{% assign all_items = site.data[site.metadata] | where_exp: 'item', 'item.objectid' %}
+{% assign artifacts = all_items | where_exp: 'item', 'item.artifact == "yes"' | sort: 'date' %}
 
 <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mt-2">
 {% for item in artifacts %}
