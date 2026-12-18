@@ -3,4 +3,5 @@ date,Year Hired,true,,Year Hired
 status,Rank / Status,,,
 location,PhD Institution,true,,PhD Institution
 phd_year,PhD Year,,,PhD Year
+subject,Subjects,true,,
 faculty_featured,Faculty Featured,true,true,
