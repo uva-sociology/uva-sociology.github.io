@@ -1,5 +1,9 @@
 objectid,date,title,display_template,format,filename,faculty_featured,status,location,phd_year,latitude,longitude,image_thumb,subject,artifact
 rae_interview,2001,Interview with Rae Blumberg,video,video/mp4,https://virginia.app.box.com/embed/s/bf0dsgn8aijih775bvdtjhbx5ua7shyv?sortColumn=date,,,,,,,blumberg.jpg,,yes
+caplow_interview,2001,Interview with Ted Caplow,video,video/mp4,https://virginia.app.box.com/embed/s/nxv1jlseecfluntrlwpr8h65ichmy5ta?sortColumn=date,,,,,,,caplow.jpg,,yes
+guterbock_interview,2001,Interview with Tom Guterbock,video,video/mp4,https://virginia.app.box.com/embed/s/e8slei51mnl8v5ddga81a9jyxun8gvx3?sortColumn=date,,,,,,,tguterbock2012.jpg,,yes
+nock_interview,2001,Interview with Steve Knock,video,video/mp4,https://virginia.app.box.com/embed/s/dfb9ccobw28hugge04ejshokr1r34o9r?sortColumn=date,,,,,,,SLNock.JPG,,yes
+kingston_interview,2001,Interview with Paul Kingston,video,video/mp4,https://virginia.app.box.com/embed/s/ss40tbapppyzii2y9tegp9vgvpbbbkiw?sortColumn=date,,,,,,,Kingston.jpg,,yes
 Institute_for_Research_in_the_Social_Sciences,1930,Institute for Research in the Social Sciences,image,image/png,InstituteSocialScience.png,Wilson Gee,,,,,,InstituteSocialScience.png,,yes
 Academic_Poster,1926,Academic Poster,pdf,application/pdf,Corks_Curls_1926_Art.pdf,,,,,,,academic_corkcurl_1926.png,,yes
 Sociology_and_Anthropology,1955,Sociology and Anthropology,image,image/png,anthroBOV.png,,,,,,,anthroBOV.png,,yes
