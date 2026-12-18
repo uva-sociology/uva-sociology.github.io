@@ -1,13 +1,14 @@
 objectid,date,title,display_template,format,filename,faculty_featured,status,location,phd_year,latitude,longitude,image_thumb,subject,artifact
-Institute_for_Research_in_the_Social_Sciences,1930,Institute for Research in the Social Sciences,image,image/png,InstituteSocialScience.png,Wilson Gee,Institute for Research in the Social Sciences Report (example),,,,,InstituteSocialScience.png,,yes
-Academic_Poster,1926,Academic Poster,pdf,application/pdf,Corks_Curls_1926_Art.pdf,,Milestone: Floyd Nelson House's Appointment,,,,,academic_corkcurl_1926.png,,yes
-Sociology_and_Anthropology,1955,Sociology and Anthropology,image,image/png,anthroBOV.png,,Milestone: Department of Sociology and Anthropology,,,,,,,yes
-Floyd_Nelson_House_Milestone,1926,Floyd Nelson House,image,image/png,houseBOV.png,,Milestone: Floyd Nelson House's Appointment,,,,,,,yes
+rae_interview,2001,Interview with Rae Blumberg,video,video/mp4,https://virginia.app.box.com/embed/s/bf0dsgn8aijih775bvdtjhbx5ua7shyv?sortColumn=date,,,,,,,blumberg.jpg,,yes
+Institute_for_Research_in_the_Social_Sciences,1930,Institute for Research in the Social Sciences,image,image/png,InstituteSocialScience.png,Wilson Gee,,,,,,InstituteSocialScience.png,,yes
+Academic_Poster,1926,Academic Poster,pdf,application/pdf,Corks_Curls_1926_Art.pdf,,,,,,,academic_corkcurl_1926.png,,yes
+Sociology_and_Anthropology,1955,Sociology and Anthropology,image,image/png,anthroBOV.png,,,,,,,anthroBOV.png,,yes
+Floyd_Nelson_House_Milestone,1926,Floyd Nelson House's Appointment,image,image/png,houseBOV.png,,,,,,,,,yes
 Floyd_Nelson_House_Corks_Curls,1927,Floyd Nelson House (Corks & Curls),image,image/png,House_CorksCurls_1927.png,Floyd Nelson House,,,,,,,,yes
 Randall_Hall_Exterior_One,2026,Randall Hall Exterior,image,image/jpeg,randall-outside.jpeg,,,University of Virginia,,38.0342,-78.5046,,,yes
 Randall_Hall_Exterior_Two,2026,Randall Hall Exterior,image,image/jpeg,RAN_Outside_1.jpeg,,,University of Virginia,,38.0342,-78.5046,,,yes
 Randall_Hall_Interior,2026,Randall Hall Interior,image,image/jpeg,RAN_Interior_1.jpeg,,,University of Virginia,,38.0342,-78.5046,,,yes
-Anthropology,1974,Anthropology,image,image/png,anthro.png,,Milestone: First Chair of Anthropology Appointed,,,,,,,yes
+Anthropology,1974,Anthropology,image,image/png,anthro.png,,,,,,,,,yes
 William_Royal_Smithey,1918,William Royal Smithey,record,,,,Education / Educational Sociology,,,,,,Sociology of Education,
 Wilson_Gee,1923,Wilson Gee,image,image/png,gee.png,Wilson Gee,Professor of Rural Economics and Rural Sociology,University of California,,37.8719,-122.2585,,Rural Sociology; Political Economy; Research Methods; Demography; Social Welfare and Policy,
 Floyd_Nelson_House,1926,Floyd Nelson House,image,image/jpeg,HouseFloyd.jpeg,Floyd Nelson House,Professor of Sociology; Professor Emeritus,University of Chicago,1924,41.7886,-87.5987,,Sociological Theory; Race and Ethnicity; Sociology of Culture,
@@ -129,8 +130,8 @@ Natalie_B_Aviles,2019,Natalie B. Aviles,image,image/jpg,Natalie_Aviles.jpg,,Assi
 Ian_Mullins,2019,Ian Mullins,image,image/jpg,Ian_Mullins.jpg,,Assistant Professor (General Faculty),"University of California, San Diego",2018,32.8801,-117.234,,Political Sociology; Sociology of Culture; Sociology of Science and Knowledge,
 Angel_Parham,2021,Angel Parham,image,image/jpg,Angel_Parham.jpg,,Associate Professor,University of Wisconsin-Madison,2003,43.0766,-89.4125,,Historical and Comparative Sociology; Race and Ethnicity,
 Elissa_Z_Zeno,2021,Elissa Z. Zeno,image,image/jpg,zeno.jpg,,Assistant Professor (General Faculty),University of Virginia,2021,38.0336,-78.508,,Gender and Sexuality; Sociology of Family; Social Stratification and Inequality,
-B_Brian_Foster,2021,B. Brian Foster,image,image/jpg,B_Brian_Foster.jpg,,Associate Professor,"University of North Carolina, Chapel Hill",2017,35.9049,-79.0469,,Sociology of Culture; Research Methods,
-Esra_Sarıoğlu,2023,Esra Sarıoğlu,image,image/jpeg,Esra_Sarioglu.jpeg,,Assistant Professor,SUNY Binghamton University,2013,42.0889,-75.9669,,Social Psychology; Sociological Theory; Gender and Sexuality; Work and Organizations; Globalization; Urban and Community Sociology,
+B_Brian_Foster,2021,B. Brian Foster,image,image/jpg,B_Brian_Foster.jpg,,Associate Professor,"University of North Carolina at Chapel Hill",2017,35.9049,-79.0469,,Sociology of Culture; Research Methods,
+Esra_Sarioğlu,2023,Esra Sarioğlu,image,image/jpeg,Esra_Sarioglu.jpeg,,Assistant Professor,SUNY Binghamton University,2013,42.0889,-75.9669,,Social Psychology; Sociological Theory; Gender and Sexuality; Work and Organizations; Globalization; Urban and Community Sociology,
 Baris_Unlu,2023,Baris Unlu,image,image/jpg,Baris_Unlu.jpg,,Assistant Professor (General Faculty),SUNY Binghamton University,2008,42.0889,-75.9669,,Race and Ethnicity; Political Sociology; Historical and Comparative Sociology,
 PierreChristian_Fink,2024,Pierre-Christian Fink,image,image/jpg,Fink.jpg,,Assistant Professor,Columbia University,2020,40.8075,-73.9626,,Environmental Sociology; Political Economy; Political Sociology; Research Methods,
 Daniel_Driscoll,2024,Daniel Driscoll,image,image/jpg,Dan_Driscoll.jpg,,Assistant Professor,"University of California, San Diego",2022,32.8801,-117.234,,Political Economy; Political Sociology; Historical and Comparative Sociology; Sociological Theory,
